@@ -1,0 +1,9 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <solid android:color="#2267FF"/>
+
+    <!-- Rounded corners (same as Convert button) -->
+    <corners android:radius="50dp" />
+
+</shape>

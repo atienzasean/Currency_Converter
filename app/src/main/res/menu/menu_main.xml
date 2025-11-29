@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_convert" android:title="MainActivity" />
+    <item android:id="@+id/menu_rates" android:title="RatesActivity" />
+    <item android:id="@+id/menu_history" android:title="HistoryActivity" />
+</menu>
